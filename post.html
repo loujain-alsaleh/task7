@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>تفاصيل المنشور</title>
+
+
+</head>
+
+<body>
+
+    <div class="card">
+        <h2 id="title"></h2>
+        <p id="body"></p>
+
+        <div class="info">
+            👍 الإعجابات: <span id="likes"></span><br>
+            👤 الكاتب: <span id="author"></span>
+        </div>
+
+        <div class="tags" id="tags"></div>
+
+        <h3>التعليقات</h3>
+        <div id="comments"></div>
+
+        <div class="buttons">
+            <button class="edit" onclick="editPost()">تعديل المنشور</button>
+            <button class="delete" onclick="deletePost(id)">حذف المنشور</button>
+        </div>
+    </div>
+
+    <script src="./assets/js/post.js"></script>
+
+</body>
+
+</html>
